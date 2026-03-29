@@ -57,7 +57,7 @@ Durante o desenvolvimento, enfrentamos desafios comuns com a **v4 do Tailwind**.
 ---
 
 ### 👨‍🏫 Autor
-Desenvolvido por **Pedro Moura** (ou seu nome) durante a aula de Programação.
+Desenvolvido por **Pedro Moura**  durante Workshop online.
 
 ---
 
